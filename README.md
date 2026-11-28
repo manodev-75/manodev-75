@@ -123,19 +123,3 @@ Some of the engineering areas I've worked on:
 - Enterprise authentication, access control, and infrastructure security.
 
 ---
-
-## 🚀 Featured Projects
-
-I'm continuously building and documenting practical projects that demonstrate my engineering experience.
-
-| Project | Technologies |
-|---|---|
-| Healthcare Management System | React, Node.js, PostgreSQL |
-| Real-Time Application | Node.js, Socket.io |
-| Cloud Deployment Architecture | AWS, Docker, ECS |
-| REST API Starter | Node.js, PostgreSQL |
-| Cloud Security Integration | AWS, GCP, IAM |
-
-*Project links and technical documentation will be added as each portfolio project is published.*
-**GitHub:** [@manodev-75](https://github.com/manodev-75)
-
